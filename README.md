@@ -1,5 +1,3 @@
-# 本项目不更新-仅为github项目的备份-https://github.com/AylerH/viteProject
-
 # 项目介绍
 
 这个项目是一个使用Vite、React和TypeScript构建的Markdown文件查看器。
